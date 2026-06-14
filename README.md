@@ -73,6 +73,29 @@ Year-on-year comparison shows 14.7% volume growth in Q1 2026 versus Q1 2025. Thi
 - Months Active
 - Months Zero Lift
 - Activity Status
+- ---
+
+## Dashboard 2 — NPA OMC Performance Dashboard 2025
+
+### Overview
+This dashboard analyses the performance of all 213 active Oil Marketing Companies (OMCs) registered under the National Petroleum Authority of Ghana for the 2025 distribution year.
+
+### Key Metrics
+- Total Volume Distributed: 9.27 billion litres
+- Active OMCs: 213
+- Top Company: GOIL PLC (leading market share)
+- Data Source: NPA BIDEC OMC Distribution Records 2025
+
+### Dashboard Pages
+- Page 1: OMC Performance Overview with KPI cards, monthly trend, top company bar chart, product donut chart
+- Page 2: Company deep dive with monthly and product breakdown
+- Page 3: Market share rankings across all 213 OMCs
+- Page 4: 16-month trend analysis
+- Page 5: OMC activity and licence utilisation analysis
+
+### Files
+- NPA_OMC_Dashboard_2025.pbix — Power BI source file
+- NPA_OMC_Dashboard_2025.pdf — Exported dashboard (5 pages)
 
 ## Author
 Richard Courage Cobbinah
